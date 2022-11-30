@@ -1,0 +1,15 @@
+{
+  "input": "src",
+  "main": "main",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "version": "0.0.1",
+  "output": "out",
+  "name": "Git 演示项目",
+  "description": "这里是 Git 操作演示项目"
+}
